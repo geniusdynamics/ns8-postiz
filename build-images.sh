@@ -17,7 +17,7 @@ reponame="postiz"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=ghcr.io/gitroomhq/postiz-app
-postiz_version=v2.25.3
+postiz_version=v2.26.2
 # renovate: datasource=docker packageName=docker.io/temporalio/ui
 temporalui_version=2.60.1
 # Create a new empty container image
