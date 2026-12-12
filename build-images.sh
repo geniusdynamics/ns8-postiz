@@ -52,7 +52,7 @@ buildah config --entrypoint=/ \
 	--label="org.nethserver.tcp-ports-demand=3" \
 	--label="org.nethserver.rootfull=0" \
     --label="org.nethserver.min-core=3.0.0" \
-	--label="org.nethserver.images=ghcr.io/gitroomhq/postiz-app:$postiz_version ghcr.io/getsentry/spotlight:4.12.2 docker.io/temporalio/ui:$temporalui_version docker.io/postgres:17.12-alpine3.24 docker.io/redis:7.4.12-alpine docker.io/elasticsearch:7.17.28  docker.io/temporalio/auto-setup:1.29.7 docker.io/temporalio/admin-tools:1.28.1-tctl-1.18.4-cli-1.4.1" \
+	--label="org.nethserver.images=ghcr.io/gitroomhq/postiz-app:$postiz_version ghcr.io/getsentry/spotlight:4.12.2 docker.io/temporalio/ui:$temporalui_version docker.io/postgres:17.12-alpine3.24 docker.io/redis:7.4.12-alpine docker.io/elasticsearch:7.17.28  docker.io/temporalio/auto-setup:1.29.7 docker.io/temporalio/admin-tools:1.29.7-tctl-1.18.4-cli-1.7.2" \
 	"${container}"
 # Commit the image
 buildah commit "${container}" "${repobase}/${reponame}"
